@@ -1,5 +1,15 @@
 <div align="center">
 
+<a href="https://www.srchz-technologies.com.br/global"><img src="assets/github-banner.jpg" alt="SrChZ Technologies — Solving what most people overlook" width="100%"></a>
+
+**Tell me what is stuck.** Pick one and the message opens ready on WhatsApp:
+
+[Website or app](https://wa.me/5511996869309?text=Hi%2C%20I%20came%20from%20your%20GitHub.%20I%20need%20a%20website%20or%20an%20app%20for%3A%20) · [Automation and AI](https://wa.me/5511996869309?text=Hi%2C%20I%20came%20from%20your%20GitHub.%20I%20want%20to%20automate%3A%20) · [Marketing and video](https://wa.me/5511996869309?text=Hi%2C%20I%20came%20from%20your%20GitHub.%20I%20need%20marketing%20or%20video%20for%3A%20) · [Ultrasonic inspection](https://wa.me/5511996869309?text=Hi%2C%20I%20came%20from%20your%20GitHub.%20I%20need%20an%20ultrasonic%20inspection%20of%3A%20)
+
+</div>
+
+<div align="center">
+
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3200&pause=900&color=8B5CF6&center=true&vCenter=true&width=820&lines=Solutions+Strategist;Analysis+%E2%86%92+Strategy+%E2%86%92+Execution;Solving+what+most+people+overlook;I+fix+what+others+leave+stuck" alt="SrChZ" />
 
 </div>
@@ -228,3 +238,5 @@ liked_songs:  2,934
 *"Faith is the assured expectation of what is hoped for, the evident demonstration of realities that are not seen." — Hebrews 11:1*
 
 </div>
+
+<div align="center"><sub><a href="https://www.srchz-technologies.com.br/creditos.html">Photo credits</a></sub></div>
